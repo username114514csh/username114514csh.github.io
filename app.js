@@ -6,8 +6,8 @@
       index: "PLATE I · 01 / 04",
       title: "Probabilistic Forecasting Engine",
       subtitle: "Independent Research · ForecastBench & FutureEval · 2026",
-      image: "assets/plate-harbor.jpg",
-      imageAlt: "Impressionist oil painting of a calm harbor in morning mist",
+      image: "assets/vangogh-wheatfield.jpg",
+      imageAlt: "Vincent van Gogh — Wheat Field with Cypresses (1889)",
       summary:
         "An independent probabilistic forecasting system built around strict leak-free out-of-time evaluation, empirical Bayes shrinkage, and multi-horizon calibration across macroeconomic datasets and prediction markets.",
       points: [
@@ -23,8 +23,8 @@
       index: "PLATE II · 02 / 04",
       title: "ReschedBench",
       subtitle: "Optimization Benchmark · Python · OR-Tools CP-SAT · 2026",
-      image: "assets/impressionist-hero.jpg",
-      imageAlt: "Impressionist study of morning light reflecting over calm water",
+      image: "assets/monet-venice-dusk.jpg",
+      imageAlt: "Claude Monet — San Giorgio Maggiore at Dusk (1908)",
       summary:
         "A resettable, OR-Tools CP-SAT-verified industrial manufacturing disruption rescheduling workspace engineered for long-horizon autonomous agent data synthesis and evaluation (ModelScope AI Open 2027 Track 8.1).",
       points: [
@@ -40,8 +40,8 @@
       index: "PLATE III · 03 / 04",
       title: "Long-Horizon RSI Harness",
       subtitle: "Agent Reliability · Python · Drift Stress Testing · 2026",
-      image: "assets/plate-atelier.jpg",
-      imageAlt: "Impressionist study of dawn window light across a pale studio wall",
+      image: "assets/monet-giverny-garden.jpg",
+      imageAlt: "Claude Monet — The Artist's Garden at Giverny (1900)",
       summary:
         "An immutable-kernel, regression-gated SkillBook harness paired with a 4,800-episode multi-seed adversarial drift stress suite for testing long-horizon recursive self-improvement stability (ModelScope AI Open 2027 Track 4.3).",
       points: [
@@ -57,8 +57,8 @@
       index: "PLATE IV · 04 / 04",
       title: "Trade-Viz",
       subtitle: "Quantitative Economics · JavaScript · Data Visualization · 2026",
-      image: "assets/plate-nocturne.jpg",
-      imageAlt: "Impressionist nocturnal study of twilight reflections on calm water",
+      image: "assets/vangogh-starry-rhone.jpg",
+      imageAlt: "Vincent van Gogh — Starry Night Over the Rhône (1888)",
       summary:
         "An interactive web visualization project exploring international trade relationships, bilateral flows, and macroeconomic structure with clear editorial presentation.",
       points: [
